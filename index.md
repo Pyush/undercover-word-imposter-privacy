@@ -4,7 +4,7 @@ title: Privacy Policy — Undercover: Word Impostor
 
 # Privacy Policy — Undercover: Word Impostor
 
-_Last updated: December 7, 2026_
+_Last updated: December 8, 2026_
 
 This policy explains how the Undercover: Word Impostor mobile app ("the app") handles information.
 
@@ -43,7 +43,7 @@ Online play runs on Google Firebase (Firebase Authentication, Cloud Firestore an
 
 **How long it is kept.** Rooms, matches and everything in them are set to expire 24 hours after the latest game was dealt, and are then deleted automatically, usually within a day.
 
-**Ads are required.** Online play is free because it is supported by ads. Before you can play online, the app checks that it can load an ad (see section 5). This check sends no extra information.
+**Ads are required.** Online play is free because it is supported by ads. Before you can play online, the app checks that it can load an ad (see section 5), unless you have bought "Remove ads". This check sends no extra information.
 
 ## 4. Reports and blocking
 
@@ -62,6 +62,8 @@ The app shows ads through the Google Mobile Ads SDK. When you are online, Google
 This data is used to serve, measure and personalise ads and to prevent fraud. In the EEA, UK and Switzerland you are asked for consent before personalised ads are shown, and you can change your choice at any time from **Settings → Ad Privacy Choices** in the app. You can also reset or delete your advertising ID in your device settings.
 
 Learn how Google uses this data: <https://policies.google.com/technologies/partner-sites>
+
+**Remove ads purchase.** You can buy "Remove ads" once in the app. It is sold and paid for through Google Play, under Google's terms and privacy policy; we never see your payment details. The app asks Google Play whether the Google account on your phone owns the purchase, saves the answer on your device, and checks again when the app starts, so the purchase comes back after a reinstall. Google Analytics for Firebase records that a purchase was made (section 6). Once bought, the app stops loading banner and interstitial ads.
 
 ## 6. Usage statistics (Google Analytics for Firebase)
 

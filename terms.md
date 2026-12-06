@@ -4,7 +4,7 @@ title: Terms of Service — Undercover: Word Impostor
 
 # Terms of Service — Undercover: Word Impostor
 
-_Last updated: December 7, 2026_
+_Last updated: December 8, 2026_
 
 These terms apply to the Undercover: Word Impostor mobile app ("the app"), published on Google Play by Ultimate Play Studio ("we"). By using the app you agree to them.
 
@@ -26,11 +26,13 @@ Play Online lets you play with friends in a room, or with people you don't know 
 
 Names and clues are checked against a list of blocked words, but we can't review everything people type. You can report and block a player in Quick Match. We may limit or stop access to online play for players who break these rules. Seats marked **BOT** are played by the computer.
 
-Online play is free because it is supported by ads, so it is not available while ads are blocked. Online play needs an internet connection and may sometimes be unavailable.
+Online play is free because it is supported by ads, so it is not available while ads are blocked, unless you have bought "Remove ads". Online play needs an internet connection and may sometimes be unavailable.
 
 ## 4. Ads and rewards
 
 The app is supported by ads from Google AdMob. Some word packs, colour themes and bonus word pairs can be unlocked by choosing to watch a rewarded video. A reward is granted only after the video has been watched; if no video can be loaded (for example when offline or when ads are blocked by an app or private DNS), the content stays locked. Rewards have no monetary value, cannot be exchanged or transferred, and may expire (premium word packs unlock for 24 hours; colour themes stay unlocked).
+
+**Remove ads.** "Remove ads" is a one-time in-app purchase sold through Google Play. It removes banner and interstitial ads and unlocks every word pack, colour theme and Bonus Spice pair for as long as you use the app with the same Google account; use **Restore** in Settings after reinstalling. Payments and refunds are handled by Google Play under its terms. If a purchase is refunded, its benefits are removed.
 
 ## 5. Changes and availability
 
