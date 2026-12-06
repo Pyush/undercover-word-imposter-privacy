@@ -47,7 +47,7 @@ Online play runs on Google Firebase (Firebase Authentication, Cloud Firestore an
 
 ## 4. Reports and blocking
 
-In Quick Match you can report another real player, for example for an offensive name or clues. A report contains your anonymous ID, the reported player's anonymous ID, their name and the clues they gave in that match, the reason you picked, the match ID and the time. We use reports only to check for abuse, and they are deleted automatically after 90 days.
+In Quick Match you can report another real player, for example for an offensive name or clues. A report contains your anonymous ID, the reported player's anonymous ID, their name and the clues they gave in that match, the reason you picked, the match ID and the time. We use reports only to check for abuse, and they are deleted automatically after 60 days.
 
 When you report a player, they are also blocked: their anonymous ID is saved on your device, and you won't be matched with them again.
 
@@ -100,7 +100,7 @@ Pass-the-phone player names, custom word pairs, preferences, match statistics, y
 
 ## 10. Deleting your data
 
-Online games are deleted automatically within about two days (section 3), and reports after 90 days (section 4). If you would like a report or other online data deleted sooner, email us with the name you used and roughly when you played, and we will delete what we can find.
+Online games are deleted automatically within about two days (section 3), and reports after 60 days (section 4). If you would like a report or other online data deleted sooner, email us with the name you used and roughly when you played, and we will delete what we can find.
 
 ## 11. Children's privacy
 
