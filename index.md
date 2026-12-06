@@ -40,6 +40,7 @@ To learn which features are used and to fix problems, the app sends usage events
 - word packs unlocked or played, and the outcome of rewarded ads
 - taps in the "More apps" list
 - notifications opened, and whether notifications were allowed
+- colour themes chosen or unlocked
 - in-app update prompts
 
 Google also collects an app-instance identifier, device model, operating system, app version, language, approximate location (country/region derived from IP address) and, where available, the advertising ID. These statistics are not used to identify you, and Google keeps them for a limited period under the Google Analytics data retention settings.
