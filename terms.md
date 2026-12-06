@@ -4,7 +4,7 @@ title: Terms of Service — Undercover: Word Impostor
 
 # Terms of Service — Undercover: Word Impostor
 
-_Last updated: November 21, 2026_
+_Last updated: December 6, 2026_
 
 These terms apply to the Undercover: Word Impostor mobile app ("the app"), published on Google Play by Ultimate Play Studio ("we"). By using the app you agree to them.
 
@@ -18,7 +18,7 @@ Player names and custom word pairs you type stay on your device. You are respons
 
 ## 3. Ads and rewards
 
-The app is supported by ads from Google AdMob. Some word packs can be unlocked by choosing to watch a rewarded video. Rewards such as unlocked packs or bonus word pairs have no monetary value, cannot be exchanged or transferred, and may expire (premium packs unlock for 24 hours). If no video is available, we may grant a reward anyway; this is not guaranteed.
+The app is supported by ads from Google AdMob. Some word packs, colour themes and bonus word pairs can be unlocked by choosing to watch a rewarded video. A reward is granted only after the video has been watched; if no video can be loaded (for example when offline or when ads are blocked by an app or private DNS), the content stays locked. Rewards have no monetary value, cannot be exchanged or transferred, and may expire (premium word packs unlock for 24 hours; colour themes stay unlocked).
 
 ## 4. Changes and availability
 
